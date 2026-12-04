@@ -4,7 +4,7 @@ Arduino-based vehicle crash detector that sends an SMS with a Google Maps link a
 
 B.E. Electronics major project, Vidyalankar Institute of Technology, Mumbai (2023–2024). Team: Shritej Magare, Meet Limbani, Sahil Sharma, Bhargav Rane; guide: Dr. Nayana Mahajan. Paper submitted to the International Conference on Advances in Technology and Management (ICATM 2024).
 
-<p align="center"><img src="docs/wiring_diagram.png" width="720" alt="Wiring diagram: Arduino Nano, GY-61 accelerometer, NEO-6M GPS, SIM800L GSM, 16x2 I2C LCD, buzzer and cancel button"></p>
+<p align="center"><img src="docs/connections.svg" width="760" alt="Connections: accelerometer on A1 to A3, LCD on A4 and A5, buzzer and button on D12 and D11, GPS on D8 and D9, GSM on D2 and D3"></p>
 
 ## How it works
 
@@ -34,7 +34,7 @@ firmware/accident-alert-gsm/   main sketch: impact detection, GPS, SMS + call, c
 firmware/algorithm-test/       accelerometer-only sketch for tuning the sensitivity threshold
 firmware/i2c-scanner/          finds the LCD's I2C address
 firmware/lcd-test/             checks the LCD wiring
-docs/                          wiring diagram, project paper
+docs/                          connection diagram, project paper
 ```
 
 ## Build and flash
